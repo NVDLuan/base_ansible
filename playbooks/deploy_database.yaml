@@ -1,0 +1,5 @@
+- name: Deploy PostgreSQL with Docker
+  hosts: luan
+  become: true
+  roles:
+    - postgres_docker

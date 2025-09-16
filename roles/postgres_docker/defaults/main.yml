@@ -1,0 +1,7 @@
+postgres_version: "15"
+postgres_container_name: "postgres_app1"
+postgres_port: 5434
+postgres_user: myuser
+postgres_password: mypassword
+postgres_db: mydb
+postgres_data_dir: /opt/postgres/app_data
